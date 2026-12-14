@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "project": "Personal Expense Tracker and Budget Dashboard",
+    "data_source": "Synthetic relational dataset (seed=42, 2024-01 to 2025-12)",
+    "currency": "INR",
+    "reconciliation_diff_inr": 0.0
+  },
+  "core_kpis": {
+    "total_clean_transactions": 35825,
+    "total_settled_transactions": 34118,
+    "total_completed_expenses": 32576,
+    "total_refund_transactions": 1542,
+    "total_pending_cancelled_transactions": 1707,
+    "total_gross_expense_inr": 65095279.23,
+    "total_refund_amount_inr": 2415742.25,
+    "net_spend_inr": 62679536.98,
+    "avg_expense_inr": 1998.26,
+    "median_expense_inr": 792.38,
+    "refund_rate_pct": 4.52,
+    "discretionary_spend_share_pct": 41.2,
+    "essential_spend_share_pct": 58.8,
+    "top_category_name": "Housing & Rent",
+    "top_category_net_spend_inr": 20562589.97,
+    "top_category_share_pct": 32.81,
+    "total_budget_allocated_all_rows_inr": 115731510.0,
+    "active_budget_allocated_inr": 50047310.0,
+    "overall_budget_utilization_pct": 54.16,
+    "active_budget_utilization_pct": 89.21,
+    "active_budget_pairs_count": 15647,
+    "budget_breach_count": 4219,
+    "budget_breach_rate_pct": 26.96,
+    "latest_month": "2025-12",
+    "latest_month_net_spend_inr": 3277829.28,
+    "latest_mom_growth_pct": -11.7
+  },
+  "test_cases_audit": {
+    "originally_uncategorised_count": 480,
+    "resolved_uncategorised_count": 480,
+    "remaining_uncategorised_count": 0,
+    "month_end_boundary_txns": 1301,
+    "cross_month_settlement_txns": 173
+  },
+  "segment_breakdown": [
+    {
+      "user_segment": "Early Career",
+      "settled_txns": 10134,
+      "net_spend_inr": 16671635.4,
+      "avg_txn_inr": 1761.55,
+      "breach_rate_pct": 25.9
+    },
+    {
+      "user_segment": "Freelancer",
+      "settled_txns": 5386,
+      "net_spend_inr": 12496800.82,
+      "avg_txn_inr": 2506.28,
+      "breach_rate_pct": 33.1
+    },
+    {
+      "user_segment": "Mid-Career Professional",
+      "settled_txns": 9697,
+      "net_spend_inr": 25544231.9,
+      "avg_txn_inr": 2849.8,
+      "breach_rate_pct": 27.01
+    },
+    {
+      "user_segment": "Student",
+      "settled_txns": 8901,
+      "net_spend_inr": 7966868.86,
+      "avg_txn_inr": 957.88,
+      "breach_rate_pct": 24.27
+    }
+  ],
+  "channel_breakdown": [
+    {
+      "payment_channel": "Card",
+      "completed_txns": 15356,
+      "gross_spend_inr": 32749330.89,
+      "avg_ticket_inr": 2132.67
+    },
+    {
+      "payment_channel": "Digital UPI",
+      "completed_txns": 8543,
+      "gross_spend_inr": 17312450.75,
+      "avg_ticket_inr": 2026.51
+    },
+    {
+      "payment_channel": "Cash",
+      "completed_txns": 5517,
+      "gross_spend_inr": 8404585.63,
+      "avg_ticket_inr": 1523.4
+    },
+    {
+      "payment_channel": "NetBanking",
+      "completed_txns": 3160,
+      "gross_spend_inr": 6628911.96,
+      "avg_ticket_inr": 2097.76
+    }
+  ],
+  "monthly_trend": [
+    {
+      "year_month": "2024-01",
+      "net_spend_inr": 2329034.92,
+      "total_budget_inr": 4738680.0,
+      "mom_growth_pct": null
+    },
+    {
+      "year_month": "2024-02",
+      "net_spend_inr": 1990550.03,
+      "total_budget_inr": 4713760.0,
+      "mom_growth_pct": -14.53
+    },
+    {
+      "year_month": "2024-03",
+      "net_spend_inr": 2474752.19,
+      "total_budget_inr": 4725350.0,
+      "mom_growth_pct": 24.33
+    },
+    {
+      "year_month": "2024-04",
+      "net_spend_inr": 2153980.02,
+      "total_budget_inr": 4728210.0,
+      "mom_growth_pct": -12.96
+    },
+    {
+      "year_month": "2024-05",
+      "net_spend_inr": 2183269.06,
+      "total_budget_inr": 4732530.0,
+      "mom_growth_pct": 1.36
+    },
+    {
+      "year_month": "2024-06",
+      "net_spend_inr": 2214676.43,
+      "total_budget_inr": 4721340.0,
+      "mom_growth_pct": 1.44
+    },
+    {
+      "year_month": "2024-07",
+      "net_spend_inr": 2671658.84,
+      "total_budget_inr": 4725040.0,
+      "mom_growth_pct": 20.63
+    },
+    {
+      "year_month": "2024-08",
+      "net_spend_inr": 2358653.89,
+      "total_budget_inr": 4726240.0,
+      "mom_growth_pct": -11.72
+    },
+    {
+      "year_month": "2024-09",
+      "net_spend_inr": 2300669.25,
+      "total_budget_inr": 4739250.0,
+      "mom_growth_pct": -2.46
+    },
+    {
+      "year_month": "2024-10",
+      "net_spend_inr": 3475476.62,
+      "total_budget_inr": 4722460.0,
+      "mom_growth_pct": 51.06
+    },
+    {
+      "year_month": "2024-11",
+      "net_spend_inr": 3465973.43,
+      "total_budget_inr": 4720650.0,
+      "mom_growth_pct": -0.27
+    },
+    {
+      "year_month": "2024-12",
+      "net_spend_inr": 3354599.52,
+      "total_budget_inr": 4730870.0,
+      "mom_growth_pct": -3.21
+    },
+    {
+      "year_month": "2025-01",
+      "net_spend_inr": 2393557.5,
+      "total_budget_inr": 4902900.0,
+      "mom_growth_pct": -28.65
+    },
+    {
+      "year_month": "2025-02",
+      "net_spend_inr": 2339825.48,
+      "total_budget_inr": 4923360.0,
+      "mom_growth_pct": -2.24
+    },
+    {
+      "year_month": "2025-03",
+      "net_spend_inr": 2384510.41,
+      "total_budget_inr": 4940610.0,
+      "mom_growth_pct": 1.91
+    },
+    {
+      "year_month": "2025-04",
+      "net_spend_inr": 2374343.76,
+      "total_budget_inr": 4912640.0,
+      "mom_growth_pct": -0.43
+    },
+    {
+      "year_month": "2025-05",
+      "net_spend_inr": 2397432.3,
+      "total_budget_inr": 4934960.0,
+      "mom_growth_pct": 0.97
+    },
+    {
+      "year_month": "2025-06",
+      "net_spend_inr": 2091163.16,
+      "total_budget_inr": 4922250.0,
+      "mom_growth_pct": -12.77
+    },
+    {
+      "year_month": "2025-07",
+      "net_spend_inr": 2485848.45,
+      "total_budget_inr": 4919960.0,
+      "mom_growth_pct": 18.87
+    },
+    {
+      "year_month": "2025-08",
+      "net_spend_inr": 2306148.33,
+      "total_budget_inr": 4923920.0,
+      "mom_growth_pct": -7.23
+    },
+    {
+      "year_month": "2025-09",
+      "net_spend_inr": 2125832.66,
+      "total_budget_inr": 4905320.0,
+      "mom_growth_pct": -7.82
+    },
+    {
+      "year_month": "2025-10",
+      "net_spend_inr": 3817729.97,
+      "total_budget_inr": 4895020.0,
+      "mom_growth_pct": 79.59
+    },
+    {
+      "year_month": "2025-11",
+      "net_spend_inr": 3712021.48,
+      "total_budget_inr": 4910320.0,
+      "mom_growth_pct": -2.77
+    },
+    {
+      "year_month": "2025-12",
+      "net_spend_inr": 3277829.28,
+      "total_budget_inr": 4915870.0,
+      "mom_growth_pct": -11.7
+    }
+  ],
+  "stretch_classifier": {
+    "disclaimer": "Optional stretch model trained on synthetic user-category-month data; describes synthetic associations only and must never drive individual credit or financial decisions.",
+    "model": "RandomForestClassifier (class_weight='balanced')",
+    "sample_rows_active_budgets": 15647,
+    "positive_breach_rate_pct": 26.96,
+    "precision_breach": 0.4825,
+    "recall_breach": 0.6654,
+    "f1_breach": 0.5594,
+    "roc_auc": 0.7809,
+    "top_features": [
+      {
+        "feature": "budget_limit_inr",
+        "importance": 0.1694
+      },
+      {
+        "feature": "category_name_Transport & Fuel",
+        "importance": 0.145
+      },
+      {
+        "feature": "monthly_income_inr",
+        "importance": 0.0791
+      },
+      {
+        "feature": "category_name_Groceries",
+        "importance": 0.0787
+      },
+      {
+        "feature": "month_num",
+        "importance": 0.0648
+      },
+      {
+        "feature": "category_name_Travel",
+        "importance": 0.0596
+      },
+      {
+        "feature": "category_name_Shopping & Lifestyle",
+        "importance": 0.0554
+      },
+      {
+        "feature": "expense_type_Discretionary",
+        "importance": 0.0484
+      },
+      {
+        "feature": "expense_type_Essential",
+        "importance": 0.0437
+      },
+      {
+        "feature": "category_name_Education & Upskilling",
+        "importance": 0.0379
+      }
+    ]
+  }
+}

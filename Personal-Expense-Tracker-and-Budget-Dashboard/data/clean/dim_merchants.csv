@@ -1,0 +1,68 @@
+merchant_id,merchant_name,default_category_id,merchant_type,city_tier_availability
+MCH000,Unknown / Unverified Merchant,CAT999,P2P / Unverified,All Tiers
+MCH001,UrbanNest Rentals,CAT001,Utility Provider,Tier 1-2
+MCH002,NoBroker Pay,CAT001,Online,All Tiers
+MCH003,MyGate Society Maintenance,CAT002,Utility Provider,Tier 1-2
+MCH004,Urban Company Home,CAT002,Online,Tier 1-2
+MCH005,Blinkit,CAT003,Online,Tier 1-2
+MCH006,BigBasket,CAT003,Online,Tier 1-2
+MCH007,DMart Ready,CAT003,Offline Retail,All Tiers
+MCH008,Reliance Smart,CAT003,Offline Retail,All Tiers
+MCH009,Local Kirana Mart,CAT003,Offline Retail,All Tiers
+MCH010,Country Delight,CAT004,Subscription,Tier 1-2
+MCH011,Zepto Fresh,CAT004,Online,Tier 1-2
+MCH012,Mother Dairy Booth,CAT004,Offline Retail,All Tiers
+MCH013,Swiggy,CAT005,Online,All Tiers
+MCH014,Zomato,CAT005,Online,All Tiers
+MCH015,EatClub,CAT005,Online,Tier 1-2
+MCH016,Starbucks India,CAT006,Offline Retail,Tier 1-2
+MCH017,Third Wave Coffee,CAT006,Offline Retail,Tier 1-2
+MCH018,Barbeque Nation,CAT006,Offline Retail,All Tiers
+MCH019,Local Udupi Cafe,CAT006,Offline Retail,All Tiers
+MCH020,Uber India,CAT007,Online,All Tiers
+MCH021,Ola Cabs,CAT007,Online,All Tiers
+MCH022,Rapido Bike,CAT007,Online,All Tiers
+MCH023,Metro Rail Card,CAT007,Offline Retail,Tier 1-2
+MCH024,IndianOil Fuel,CAT008,Offline Retail,All Tiers
+MCH025,HPCL Petrol Pump,CAT008,Offline Retail,All Tiers
+MCH026,Shell Fuel Station,CAT008,Offline Retail,Tier 1-2
+MCH027,BESCOM / State Power,CAT009,Utility Provider,All Tiers
+MCH028,Tata Power,CAT009,Utility Provider,Tier 1-2
+MCH029,Mahanagar Gas,CAT009,Utility Provider,All Tiers
+MCH030,JioFiber Broadband,CAT010,Subscription,All Tiers
+MCH031,Airtel Postpaid,CAT010,Subscription,All Tiers
+MCH032,ACT Fibernet,CAT010,Subscription,Tier 1-2
+MCH033,Myntra,CAT011,Online,All Tiers
+MCH034,Ajio,CAT011,Online,All Tiers
+MCH035,Zudio Retail,CAT011,Offline Retail,All Tiers
+MCH036,Westside,CAT011,Offline Retail,All Tiers
+MCH037,Amazon India,CAT012,Online,All Tiers
+MCH038,Flipkart,CAT012,Online,All Tiers
+MCH039,Croma Electronics,CAT012,Offline Retail,Tier 1-2
+MCH040,Nykaa,CAT013,Online,All Tiers
+MCH041,Mamaearth Store,CAT013,Online,All Tiers
+MCH042,Apollo Pharmacy,CAT014,Offline Retail,All Tiers
+MCH043,PharmEasy,CAT014,Online,All Tiers
+MCH044,Tata 1mg,CAT014,Online,All Tiers
+MCH045,Practo Clinic,CAT015,Online,Tier 1-2
+MCH046,Dr Lal PathLabs,CAT015,Offline Retail,All Tiers
+MCH047,Manipal Diagnostics,CAT015,Offline Retail,Tier 1-2
+MCH048,Netflix India,CAT016,Subscription,All Tiers
+MCH049,Spotify India,CAT016,Subscription,All Tiers
+MCH050,Amazon Prime,CAT016,Subscription,All Tiers
+MCH051,Disney+ Hotstar,CAT016,Subscription,All Tiers
+MCH052,BookMyShow,CAT017,Online,All Tiers
+MCH053,PVR Inox,CAT017,Offline Retail,All Tiers
+MCH054,Coursera,CAT018,Online,All Tiers
+MCH055,Udemy,CAT018,Online,All Tiers
+MCH056,Crossword Bookstore,CAT018,Offline Retail,All Tiers
+MCH057,University / Exam Portal,CAT019,Utility Provider,All Tiers
+MCH058,NPTEL Certification,CAT019,Online,All Tiers
+MCH059,IndiGo Airlines,CAT020,Online,All Tiers
+MCH060,IRCTC Rail,CAT020,Online,All Tiers
+MCH061,RedBus,CAT020,Online,All Tiers
+MCH062,MakeMyTrip Hotels,CAT021,Online,All Tiers
+MCH063,Airbnb India,CAT021,Online,Tier 1-2
+MCH064,Treebo Hotels,CAT021,Offline Retail,All Tiers
+MCH065,UPI P2P Transfer,CAT999,P2P / Unverified,All Tiers
+MCH066,Merchant QR Pay,CAT999,P2P / Unverified,All Tiers

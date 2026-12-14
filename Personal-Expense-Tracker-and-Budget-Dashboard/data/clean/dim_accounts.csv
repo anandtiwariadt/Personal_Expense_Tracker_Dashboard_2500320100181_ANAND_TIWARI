@@ -1,0 +1,464 @@
+account_id,user_id,account_type,bank_or_provider,payment_channel,is_active
+ACC0001,USR001,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0002,USR001,Debit Card,SBI Card,Card,Y
+ACC0003,USR001,Credit Card,Axis Bank,Card,Y
+ACC0004,USR001,Savings Bank,SBI Savings,NetBanking,Y
+ACC0005,USR002,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0006,USR002,Debit Card,HDFC Bank,Card,Y
+ACC0007,USR002,Credit Card,HDFC Bank,Card,Y
+ACC0008,USR002,Cash,Cash Wallet,Cash,Y
+ACC0009,USR003,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0010,USR003,Debit Card,SBI Card,Card,Y
+ACC0011,USR003,Cash,Cash Wallet,Cash,Y
+ACC0012,USR004,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0013,USR004,Debit Card,SBI Card,Card,Y
+ACC0014,USR004,Credit Card,SBI Card,Card,Y
+ACC0015,USR004,Cash,Cash Wallet,Cash,Y
+ACC0016,USR005,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0017,USR005,Debit Card,SBI Card,Card,Y
+ACC0018,USR005,Credit Card,Axis Bank,Card,Y
+ACC0019,USR005,Cash,Cash Wallet,Cash,Y
+ACC0020,USR006,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0021,USR006,Debit Card,ICICI Bank,Card,Y
+ACC0022,USR006,Credit Card,Kotak Mahindra,Card,Y
+ACC0023,USR006,Savings Bank,ICICI Savings,NetBanking,Y
+ACC0024,USR007,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0025,USR007,Debit Card,Axis Bank,Card,Y
+ACC0026,USR007,Credit Card,ICICI Bank,Card,Y
+ACC0027,USR007,Savings Bank,SBI Savings,NetBanking,Y
+ACC0028,USR008,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0029,USR008,Debit Card,HDFC Bank,Card,Y
+ACC0030,USR008,Credit Card,SBI Card,Card,Y
+ACC0031,USR008,Cash,Cash Wallet,Cash,Y
+ACC0032,USR009,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0033,USR009,Debit Card,Axis Bank,Card,Y
+ACC0034,USR009,Credit Card,Kotak Mahindra,Card,Y
+ACC0035,USR009,Cash,Cash Wallet,Cash,Y
+ACC0036,USR010,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0037,USR010,Debit Card,Kotak Mahindra,Card,Y
+ACC0038,USR010,Savings Bank,SBI Savings,NetBanking,Y
+ACC0039,USR011,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0040,USR011,Debit Card,Kotak Mahindra,Card,Y
+ACC0041,USR011,Credit Card,Axis Bank,Card,Y
+ACC0042,USR011,Cash,Cash Wallet,Cash,Y
+ACC0043,USR012,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0044,USR012,Debit Card,Kotak Mahindra,Card,N
+ACC0045,USR012,Credit Card,Kotak Mahindra,Card,Y
+ACC0046,USR012,Savings Bank,Axis Savings,NetBanking,Y
+ACC0047,USR013,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0048,USR013,Debit Card,ICICI Bank,Card,Y
+ACC0049,USR013,Credit Card,ICICI Bank,Card,Y
+ACC0050,USR013,Savings Bank,HDFC Savings,NetBanking,Y
+ACC0051,USR014,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0052,USR014,Debit Card,Kotak Mahindra,Card,Y
+ACC0053,USR014,Credit Card,Axis Bank,Card,Y
+ACC0054,USR014,Cash,Cash Wallet,Cash,Y
+ACC0055,USR015,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0056,USR015,Debit Card,ICICI Bank,Card,Y
+ACC0057,USR015,Credit Card,ICICI Bank,Card,Y
+ACC0058,USR015,Savings Bank,Axis Savings,NetBanking,Y
+ACC0059,USR016,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0060,USR016,Debit Card,Axis Bank,Card,Y
+ACC0061,USR016,Cash,Cash Wallet,Cash,Y
+ACC0062,USR017,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0063,USR017,Debit Card,Axis Bank,Card,Y
+ACC0064,USR017,Credit Card,Kotak Mahindra,Card,Y
+ACC0065,USR017,Cash,Cash Wallet,Cash,Y
+ACC0066,USR018,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0067,USR018,Debit Card,SBI Card,Card,Y
+ACC0068,USR018,Credit Card,Kotak Mahindra,Card,Y
+ACC0069,USR018,Cash,Cash Wallet,Cash,Y
+ACC0070,USR019,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0071,USR019,Debit Card,HDFC Bank,Card,Y
+ACC0072,USR019,Credit Card,ICICI Bank,Card,Y
+ACC0073,USR019,Cash,Cash Wallet,Cash,Y
+ACC0074,USR020,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0075,USR020,Debit Card,SBI Card,Card,Y
+ACC0076,USR020,Credit Card,SBI Card,Card,N
+ACC0077,USR020,Cash,Cash Wallet,Cash,Y
+ACC0078,USR021,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0079,USR021,Debit Card,Kotak Mahindra,Card,N
+ACC0080,USR021,Credit Card,SBI Card,Card,Y
+ACC0081,USR021,Savings Bank,ICICI Savings,NetBanking,Y
+ACC0082,USR022,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0083,USR022,Debit Card,HDFC Bank,Card,Y
+ACC0084,USR022,Credit Card,HDFC Bank,Card,N
+ACC0085,USR022,Savings Bank,Axis Savings,NetBanking,N
+ACC0086,USR023,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0087,USR023,Debit Card,HDFC Bank,Card,Y
+ACC0088,USR023,Savings Bank,SBI Savings,NetBanking,Y
+ACC0089,USR024,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0090,USR024,Debit Card,Axis Bank,Card,N
+ACC0091,USR024,Credit Card,Kotak Mahindra,Card,Y
+ACC0092,USR024,Savings Bank,SBI Savings,NetBanking,Y
+ACC0093,USR025,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0094,USR025,Debit Card,HDFC Bank,Card,Y
+ACC0095,USR025,Credit Card,ICICI Bank,Card,Y
+ACC0096,USR025,Savings Bank,ICICI Savings,NetBanking,Y
+ACC0097,USR026,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0098,USR026,Debit Card,HDFC Bank,Card,Y
+ACC0099,USR026,Credit Card,Kotak Mahindra,Card,Y
+ACC0100,USR026,Savings Bank,ICICI Savings,NetBanking,Y
+ACC0101,USR027,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0102,USR027,Debit Card,HDFC Bank,Card,Y
+ACC0103,USR027,Credit Card,Kotak Mahindra,Card,Y
+ACC0104,USR027,Savings Bank,HDFC Savings,NetBanking,Y
+ACC0105,USR028,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0106,USR028,Debit Card,HDFC Bank,Card,Y
+ACC0107,USR028,Credit Card,Axis Bank,Card,Y
+ACC0108,USR028,Savings Bank,SBI Savings,NetBanking,Y
+ACC0109,USR029,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0110,USR029,Debit Card,Kotak Mahindra,Card,Y
+ACC0111,USR029,Credit Card,Axis Bank,Card,Y
+ACC0112,USR029,Cash,Cash Wallet,Cash,Y
+ACC0113,USR030,UPI Wallet,Paytm / Axis,Digital UPI,N
+ACC0114,USR030,Debit Card,Axis Bank,Card,Y
+ACC0115,USR030,Credit Card,ICICI Bank,Card,Y
+ACC0116,USR030,Savings Bank,SBI Savings,NetBanking,Y
+ACC0117,USR031,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0118,USR031,Debit Card,HDFC Bank,Card,Y
+ACC0119,USR031,Credit Card,SBI Card,Card,Y
+ACC0120,USR031,Savings Bank,Axis Savings,NetBanking,Y
+ACC0121,USR032,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0122,USR032,Debit Card,ICICI Bank,Card,Y
+ACC0123,USR032,Credit Card,HDFC Bank,Card,Y
+ACC0124,USR032,Cash,Cash Wallet,Cash,Y
+ACC0125,USR033,UPI Wallet,BHIM / SBI,Digital UPI,N
+ACC0126,USR033,Debit Card,Axis Bank,Card,Y
+ACC0127,USR033,Cash,Cash Wallet,Cash,Y
+ACC0128,USR034,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0129,USR034,Debit Card,ICICI Bank,Card,Y
+ACC0130,USR034,Cash,Cash Wallet,Cash,Y
+ACC0131,USR035,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0132,USR035,Debit Card,Axis Bank,Card,Y
+ACC0133,USR035,Credit Card,ICICI Bank,Card,Y
+ACC0134,USR035,Savings Bank,ICICI Savings,NetBanking,Y
+ACC0135,USR036,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0136,USR036,Debit Card,Kotak Mahindra,Card,Y
+ACC0137,USR036,Credit Card,HDFC Bank,Card,Y
+ACC0138,USR036,Savings Bank,ICICI Savings,NetBanking,N
+ACC0139,USR037,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0140,USR037,Debit Card,Axis Bank,Card,Y
+ACC0141,USR037,Credit Card,ICICI Bank,Card,Y
+ACC0142,USR037,Savings Bank,Axis Savings,NetBanking,Y
+ACC0143,USR038,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0144,USR038,Debit Card,Axis Bank,Card,Y
+ACC0145,USR038,Credit Card,ICICI Bank,Card,N
+ACC0146,USR038,Cash,Cash Wallet,Cash,Y
+ACC0147,USR039,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0148,USR039,Debit Card,ICICI Bank,Card,Y
+ACC0149,USR039,Credit Card,HDFC Bank,Card,Y
+ACC0150,USR039,Cash,Cash Wallet,Cash,Y
+ACC0151,USR040,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0152,USR040,Debit Card,HDFC Bank,Card,Y
+ACC0153,USR040,Credit Card,Kotak Mahindra,Card,Y
+ACC0154,USR040,Cash,Cash Wallet,Cash,Y
+ACC0155,USR041,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0156,USR041,Debit Card,SBI Card,Card,Y
+ACC0157,USR041,Cash,Cash Wallet,Cash,Y
+ACC0158,USR042,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0159,USR042,Debit Card,HDFC Bank,Card,Y
+ACC0160,USR042,Credit Card,SBI Card,Card,Y
+ACC0161,USR042,Cash,Cash Wallet,Cash,Y
+ACC0162,USR043,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0163,USR043,Debit Card,ICICI Bank,Card,Y
+ACC0164,USR043,Credit Card,ICICI Bank,Card,Y
+ACC0165,USR043,Cash,Cash Wallet,Cash,Y
+ACC0166,USR044,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0167,USR044,Debit Card,ICICI Bank,Card,Y
+ACC0168,USR044,Credit Card,Kotak Mahindra,Card,Y
+ACC0169,USR044,Cash,Cash Wallet,Cash,Y
+ACC0170,USR045,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0171,USR045,Debit Card,HDFC Bank,Card,Y
+ACC0172,USR045,Credit Card,HDFC Bank,Card,Y
+ACC0173,USR045,Cash,Cash Wallet,Cash,Y
+ACC0174,USR046,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0175,USR046,Debit Card,SBI Card,Card,Y
+ACC0176,USR046,Savings Bank,HDFC Savings,NetBanking,Y
+ACC0177,USR047,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0178,USR047,Debit Card,Axis Bank,Card,Y
+ACC0179,USR047,Credit Card,SBI Card,Card,Y
+ACC0180,USR047,Savings Bank,HDFC Savings,NetBanking,Y
+ACC0181,USR048,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0182,USR048,Debit Card,Axis Bank,Card,Y
+ACC0183,USR048,Credit Card,Kotak Mahindra,Card,Y
+ACC0184,USR048,Cash,Cash Wallet,Cash,Y
+ACC0185,USR049,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0186,USR049,Debit Card,ICICI Bank,Card,Y
+ACC0187,USR049,Credit Card,ICICI Bank,Card,Y
+ACC0188,USR049,Cash,Cash Wallet,Cash,Y
+ACC0189,USR050,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0190,USR050,Debit Card,HDFC Bank,Card,Y
+ACC0191,USR050,Credit Card,Axis Bank,Card,Y
+ACC0192,USR050,Savings Bank,HDFC Savings,NetBanking,Y
+ACC0193,USR051,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0194,USR051,Debit Card,SBI Card,Card,Y
+ACC0195,USR051,Credit Card,ICICI Bank,Card,Y
+ACC0196,USR051,Cash,Cash Wallet,Cash,N
+ACC0197,USR052,UPI Wallet,PhonePe / HDFC,Digital UPI,N
+ACC0198,USR052,Debit Card,ICICI Bank,Card,Y
+ACC0199,USR052,Credit Card,HDFC Bank,Card,Y
+ACC0200,USR052,Cash,Cash Wallet,Cash,Y
+ACC0201,USR053,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0202,USR053,Debit Card,Kotak Mahindra,Card,Y
+ACC0203,USR053,Credit Card,SBI Card,Card,Y
+ACC0204,USR053,Savings Bank,ICICI Savings,NetBanking,Y
+ACC0205,USR054,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0206,USR054,Debit Card,Axis Bank,Card,Y
+ACC0207,USR054,Credit Card,Kotak Mahindra,Card,Y
+ACC0208,USR054,Cash,Cash Wallet,Cash,Y
+ACC0209,USR055,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0210,USR055,Debit Card,Axis Bank,Card,Y
+ACC0211,USR055,Credit Card,Axis Bank,Card,Y
+ACC0212,USR055,Savings Bank,ICICI Savings,NetBanking,Y
+ACC0213,USR056,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0214,USR056,Debit Card,Axis Bank,Card,Y
+ACC0215,USR056,Credit Card,Kotak Mahindra,Card,Y
+ACC0216,USR056,Cash,Cash Wallet,Cash,Y
+ACC0217,USR057,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0218,USR057,Debit Card,SBI Card,Card,Y
+ACC0219,USR057,Credit Card,Axis Bank,Card,N
+ACC0220,USR057,Cash,Cash Wallet,Cash,Y
+ACC0221,USR058,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0222,USR058,Debit Card,Axis Bank,Card,Y
+ACC0223,USR058,Credit Card,HDFC Bank,Card,Y
+ACC0224,USR058,Savings Bank,Axis Savings,NetBanking,Y
+ACC0225,USR059,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0226,USR059,Debit Card,Axis Bank,Card,Y
+ACC0227,USR059,Credit Card,ICICI Bank,Card,Y
+ACC0228,USR059,Cash,Cash Wallet,Cash,Y
+ACC0229,USR060,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0230,USR060,Debit Card,HDFC Bank,Card,Y
+ACC0231,USR060,Savings Bank,Axis Savings,NetBanking,Y
+ACC0232,USR061,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0233,USR061,Debit Card,SBI Card,Card,Y
+ACC0234,USR061,Credit Card,HDFC Bank,Card,Y
+ACC0235,USR061,Savings Bank,Axis Savings,NetBanking,Y
+ACC0236,USR062,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0237,USR062,Debit Card,ICICI Bank,Card,Y
+ACC0238,USR062,Credit Card,Axis Bank,Card,Y
+ACC0239,USR062,Savings Bank,SBI Savings,NetBanking,Y
+ACC0240,USR063,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0241,USR063,Debit Card,ICICI Bank,Card,Y
+ACC0242,USR063,Credit Card,ICICI Bank,Card,Y
+ACC0243,USR063,Cash,Cash Wallet,Cash,Y
+ACC0244,USR064,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0245,USR064,Debit Card,Kotak Mahindra,Card,Y
+ACC0246,USR064,Credit Card,Axis Bank,Card,Y
+ACC0247,USR064,Cash,Cash Wallet,Cash,Y
+ACC0248,USR065,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0249,USR065,Debit Card,Kotak Mahindra,Card,Y
+ACC0250,USR065,Credit Card,HDFC Bank,Card,Y
+ACC0251,USR065,Cash,Cash Wallet,Cash,Y
+ACC0252,USR066,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0253,USR066,Debit Card,Kotak Mahindra,Card,Y
+ACC0254,USR066,Credit Card,ICICI Bank,Card,Y
+ACC0255,USR066,Cash,Cash Wallet,Cash,Y
+ACC0256,USR067,UPI Wallet,Paytm / Axis,Digital UPI,N
+ACC0257,USR067,Debit Card,ICICI Bank,Card,N
+ACC0258,USR067,Credit Card,Kotak Mahindra,Card,Y
+ACC0259,USR067,Savings Bank,HDFC Savings,NetBanking,Y
+ACC0260,USR068,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0261,USR068,Debit Card,Kotak Mahindra,Card,Y
+ACC0262,USR068,Cash,Cash Wallet,Cash,Y
+ACC0263,USR069,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0264,USR069,Debit Card,SBI Card,Card,Y
+ACC0265,USR069,Credit Card,HDFC Bank,Card,Y
+ACC0266,USR069,Cash,Cash Wallet,Cash,Y
+ACC0267,USR070,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0268,USR070,Debit Card,ICICI Bank,Card,Y
+ACC0269,USR070,Cash,Cash Wallet,Cash,Y
+ACC0270,USR071,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0271,USR071,Debit Card,Kotak Mahindra,Card,Y
+ACC0272,USR071,Credit Card,ICICI Bank,Card,Y
+ACC0273,USR071,Cash,Cash Wallet,Cash,Y
+ACC0274,USR072,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0275,USR072,Debit Card,HDFC Bank,Card,Y
+ACC0276,USR072,Credit Card,SBI Card,Card,Y
+ACC0277,USR072,Cash,Cash Wallet,Cash,Y
+ACC0278,USR073,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0279,USR073,Debit Card,SBI Card,Card,N
+ACC0280,USR073,Credit Card,Axis Bank,Card,Y
+ACC0281,USR073,Cash,Cash Wallet,Cash,Y
+ACC0282,USR074,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0283,USR074,Debit Card,ICICI Bank,Card,Y
+ACC0284,USR074,Credit Card,SBI Card,Card,Y
+ACC0285,USR074,Cash,Cash Wallet,Cash,Y
+ACC0286,USR075,UPI Wallet,Google Pay / ICICI,Digital UPI,N
+ACC0287,USR075,Debit Card,HDFC Bank,Card,Y
+ACC0288,USR075,Credit Card,HDFC Bank,Card,Y
+ACC0289,USR075,Cash,Cash Wallet,Cash,Y
+ACC0290,USR076,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0291,USR076,Debit Card,HDFC Bank,Card,Y
+ACC0292,USR076,Credit Card,ICICI Bank,Card,Y
+ACC0293,USR076,Cash,Cash Wallet,Cash,Y
+ACC0294,USR077,UPI Wallet,BHIM / SBI,Digital UPI,N
+ACC0295,USR077,Debit Card,SBI Card,Card,Y
+ACC0296,USR077,Credit Card,SBI Card,Card,Y
+ACC0297,USR077,Cash,Cash Wallet,Cash,Y
+ACC0298,USR078,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0299,USR078,Debit Card,Kotak Mahindra,Card,Y
+ACC0300,USR078,Credit Card,HDFC Bank,Card,Y
+ACC0301,USR078,Savings Bank,ICICI Savings,NetBanking,Y
+ACC0302,USR079,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0303,USR079,Debit Card,HDFC Bank,Card,Y
+ACC0304,USR079,Credit Card,Axis Bank,Card,Y
+ACC0305,USR079,Savings Bank,Axis Savings,NetBanking,Y
+ACC0306,USR080,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0307,USR080,Debit Card,SBI Card,Card,Y
+ACC0308,USR080,Credit Card,Kotak Mahindra,Card,Y
+ACC0309,USR080,Cash,Cash Wallet,Cash,Y
+ACC0310,USR081,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0311,USR081,Debit Card,Axis Bank,Card,Y
+ACC0312,USR081,Credit Card,SBI Card,Card,Y
+ACC0313,USR081,Savings Bank,SBI Savings,NetBanking,Y
+ACC0314,USR082,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0315,USR082,Debit Card,SBI Card,Card,Y
+ACC0316,USR082,Credit Card,HDFC Bank,Card,Y
+ACC0317,USR082,Savings Bank,SBI Savings,NetBanking,Y
+ACC0318,USR083,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0319,USR083,Debit Card,HDFC Bank,Card,N
+ACC0320,USR083,Credit Card,Kotak Mahindra,Card,Y
+ACC0321,USR083,Savings Bank,SBI Savings,NetBanking,Y
+ACC0322,USR084,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0323,USR084,Debit Card,ICICI Bank,Card,Y
+ACC0324,USR084,Credit Card,ICICI Bank,Card,Y
+ACC0325,USR084,Cash,Cash Wallet,Cash,Y
+ACC0326,USR085,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0327,USR085,Debit Card,SBI Card,Card,Y
+ACC0328,USR085,Credit Card,SBI Card,Card,Y
+ACC0329,USR085,Savings Bank,SBI Savings,NetBanking,Y
+ACC0330,USR086,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0331,USR086,Debit Card,ICICI Bank,Card,Y
+ACC0332,USR086,Credit Card,HDFC Bank,Card,Y
+ACC0333,USR086,Cash,Cash Wallet,Cash,Y
+ACC0334,USR087,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0335,USR087,Debit Card,ICICI Bank,Card,Y
+ACC0336,USR087,Credit Card,HDFC Bank,Card,Y
+ACC0337,USR087,Savings Bank,Axis Savings,NetBanking,Y
+ACC0338,USR088,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0339,USR088,Debit Card,HDFC Bank,Card,Y
+ACC0340,USR088,Credit Card,ICICI Bank,Card,Y
+ACC0341,USR088,Savings Bank,ICICI Savings,NetBanking,N
+ACC0342,USR089,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0343,USR089,Debit Card,Axis Bank,Card,N
+ACC0344,USR089,Credit Card,Axis Bank,Card,Y
+ACC0345,USR089,Savings Bank,SBI Savings,NetBanking,Y
+ACC0346,USR090,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0347,USR090,Debit Card,HDFC Bank,Card,Y
+ACC0348,USR090,Credit Card,SBI Card,Card,Y
+ACC0349,USR090,Savings Bank,SBI Savings,NetBanking,Y
+ACC0350,USR091,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0351,USR091,Debit Card,ICICI Bank,Card,Y
+ACC0352,USR091,Cash,Cash Wallet,Cash,Y
+ACC0353,USR092,UPI Wallet,Google Pay / ICICI,Digital UPI,N
+ACC0354,USR092,Debit Card,Kotak Mahindra,Card,Y
+ACC0355,USR092,Credit Card,Kotak Mahindra,Card,Y
+ACC0356,USR092,Savings Bank,Axis Savings,NetBanking,Y
+ACC0357,USR093,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0358,USR093,Debit Card,SBI Card,Card,Y
+ACC0359,USR093,Credit Card,Axis Bank,Card,Y
+ACC0360,USR093,Cash,Cash Wallet,Cash,Y
+ACC0361,USR094,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0362,USR094,Debit Card,ICICI Bank,Card,Y
+ACC0363,USR094,Credit Card,SBI Card,Card,Y
+ACC0364,USR094,Savings Bank,SBI Savings,NetBanking,Y
+ACC0365,USR095,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0366,USR095,Debit Card,HDFC Bank,Card,Y
+ACC0367,USR095,Credit Card,Kotak Mahindra,Card,Y
+ACC0368,USR095,Cash,Cash Wallet,Cash,N
+ACC0369,USR096,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0370,USR096,Debit Card,HDFC Bank,Card,Y
+ACC0371,USR096,Credit Card,Kotak Mahindra,Card,N
+ACC0372,USR096,Cash,Cash Wallet,Cash,Y
+ACC0373,USR097,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0374,USR097,Debit Card,Kotak Mahindra,Card,Y
+ACC0375,USR097,Credit Card,HDFC Bank,Card,Y
+ACC0376,USR097,Savings Bank,HDFC Savings,NetBanking,Y
+ACC0377,USR098,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0378,USR098,Debit Card,SBI Card,Card,Y
+ACC0379,USR098,Credit Card,HDFC Bank,Card,Y
+ACC0380,USR098,Cash,Cash Wallet,Cash,Y
+ACC0381,USR099,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0382,USR099,Debit Card,Kotak Mahindra,Card,Y
+ACC0383,USR099,Credit Card,HDFC Bank,Card,N
+ACC0384,USR099,Cash,Cash Wallet,Cash,Y
+ACC0385,USR100,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0386,USR100,Debit Card,ICICI Bank,Card,Y
+ACC0387,USR100,Credit Card,SBI Card,Card,Y
+ACC0388,USR100,Cash,Cash Wallet,Cash,Y
+ACC0389,USR101,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0390,USR101,Debit Card,Kotak Mahindra,Card,Y
+ACC0391,USR101,Cash,Cash Wallet,Cash,Y
+ACC0392,USR102,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0393,USR102,Debit Card,SBI Card,Card,Y
+ACC0394,USR102,Credit Card,ICICI Bank,Card,Y
+ACC0395,USR102,Cash,Cash Wallet,Cash,Y
+ACC0396,USR103,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0397,USR103,Debit Card,ICICI Bank,Card,Y
+ACC0398,USR103,Credit Card,HDFC Bank,Card,Y
+ACC0399,USR103,Cash,Cash Wallet,Cash,Y
+ACC0400,USR104,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0401,USR104,Debit Card,Axis Bank,Card,Y
+ACC0402,USR104,Credit Card,Axis Bank,Card,Y
+ACC0403,USR104,Cash,Cash Wallet,Cash,Y
+ACC0404,USR105,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0405,USR105,Debit Card,SBI Card,Card,Y
+ACC0406,USR105,Credit Card,Kotak Mahindra,Card,Y
+ACC0407,USR105,Cash,Cash Wallet,Cash,Y
+ACC0408,USR106,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0409,USR106,Debit Card,SBI Card,Card,Y
+ACC0410,USR106,Cash,Cash Wallet,Cash,Y
+ACC0411,USR107,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0412,USR107,Debit Card,Axis Bank,Card,Y
+ACC0413,USR107,Credit Card,Kotak Mahindra,Card,Y
+ACC0414,USR107,Cash,Cash Wallet,Cash,Y
+ACC0415,USR108,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0416,USR108,Debit Card,Axis Bank,Card,Y
+ACC0417,USR108,Credit Card,Kotak Mahindra,Card,Y
+ACC0418,USR108,Cash,Cash Wallet,Cash,Y
+ACC0419,USR109,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0420,USR109,Debit Card,Kotak Mahindra,Card,Y
+ACC0421,USR109,Credit Card,Kotak Mahindra,Card,Y
+ACC0422,USR109,Cash,Cash Wallet,Cash,Y
+ACC0423,USR110,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0424,USR110,Debit Card,HDFC Bank,Card,Y
+ACC0425,USR110,Savings Bank,ICICI Savings,NetBanking,Y
+ACC0426,USR111,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0427,USR111,Debit Card,Axis Bank,Card,Y
+ACC0428,USR111,Credit Card,ICICI Bank,Card,Y
+ACC0429,USR111,Cash,Cash Wallet,Cash,Y
+ACC0430,USR112,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0431,USR112,Debit Card,HDFC Bank,Card,Y
+ACC0432,USR112,Credit Card,ICICI Bank,Card,Y
+ACC0433,USR112,Cash,Cash Wallet,Cash,Y
+ACC0434,USR113,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0435,USR113,Debit Card,HDFC Bank,Card,Y
+ACC0436,USR113,Credit Card,ICICI Bank,Card,Y
+ACC0437,USR113,Cash,Cash Wallet,Cash,Y
+ACC0438,USR114,UPI Wallet,PhonePe / HDFC,Digital UPI,Y
+ACC0439,USR114,Debit Card,HDFC Bank,Card,Y
+ACC0440,USR114,Credit Card,SBI Card,Card,Y
+ACC0441,USR114,Cash,Cash Wallet,Cash,Y
+ACC0442,USR115,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0443,USR115,Debit Card,HDFC Bank,Card,Y
+ACC0444,USR115,Cash,Cash Wallet,Cash,Y
+ACC0445,USR116,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0446,USR116,Debit Card,HDFC Bank,Card,Y
+ACC0447,USR116,Credit Card,HDFC Bank,Card,Y
+ACC0448,USR116,Savings Bank,HDFC Savings,NetBanking,Y
+ACC0449,USR117,UPI Wallet,Google Pay / ICICI,Digital UPI,Y
+ACC0450,USR117,Debit Card,ICICI Bank,Card,Y
+ACC0451,USR117,Cash,Cash Wallet,Cash,Y
+ACC0452,USR118,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0453,USR118,Debit Card,HDFC Bank,Card,Y
+ACC0454,USR118,Credit Card,SBI Card,Card,Y
+ACC0455,USR118,Cash,Cash Wallet,Cash,Y
+ACC0456,USR119,UPI Wallet,Paytm / Axis,Digital UPI,Y
+ACC0457,USR119,Debit Card,HDFC Bank,Card,Y
+ACC0458,USR119,Credit Card,Kotak Mahindra,Card,N
+ACC0459,USR119,Cash,Cash Wallet,Cash,Y
+ACC0460,USR120,UPI Wallet,BHIM / SBI,Digital UPI,Y
+ACC0461,USR120,Debit Card,Kotak Mahindra,Card,N
+ACC0462,USR120,Credit Card,Kotak Mahindra,Card,Y
+ACC0463,USR120,Cash,Cash Wallet,Cash,Y

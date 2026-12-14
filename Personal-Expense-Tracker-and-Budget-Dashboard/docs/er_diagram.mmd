@@ -1,0 +1,99 @@
+erDiagram
+    DIM_USERS {
+        VARCHAR2(10) user_id PK
+        VARCHAR2(30) user_segment
+        VARCHAR2(10) age_group
+        VARCHAR2(30) city
+        VARCHAR2(10) city_tier
+        NUMBER(10_2) monthly_income_inr
+        VARCHAR2(15) income_bracket
+        NUMBER(3) savings_goal_pct
+        DATE onboarding_date
+    }
+
+    DIM_CATEGORIES {
+        VARCHAR2(10) category_id PK
+        VARCHAR2(40) category_name
+        VARCHAR2(40) sub_category
+        VARCHAR2(15) expense_type
+        CHAR(1) is_fixed_cost
+    }
+
+    DIM_ACCOUNTS {
+        VARCHAR2(10) account_id PK
+        VARCHAR2(10) user_id FK
+        VARCHAR2(20) account_type
+        VARCHAR2(30) bank_or_provider
+        VARCHAR2(20) payment_channel
+        CHAR(1) is_active
+    }
+
+    DIM_MERCHANTS {
+        VARCHAR2(10) merchant_id PK
+        VARCHAR2(40) merchant_name
+        VARCHAR2(10) default_category_id FK
+        VARCHAR2(25) merchant_type
+        VARCHAR2(20) city_tier_availability
+    }
+
+    DIM_DATE {
+        NUMBER(8) date_key PK
+        DATE full_date
+        NUMBER(4) year
+        NUMBER(1) quarter
+        VARCHAR2(10) quarter_label
+        NUMBER(2) month_num
+        VARCHAR2(5) month_name
+        VARCHAR2(7) year_month
+        NUMBER(2) day_of_month
+        NUMBER(1) day_of_week
+        VARCHAR2(12) day_name
+        CHAR(1) is_weekend
+        CHAR(1) is_month_end
+        VARCHAR2(15) season
+    }
+
+    FACT_MONTHLY_BUDGETS {
+        VARCHAR2(12) budget_id PK
+        VARCHAR2(10) user_id FK
+        VARCHAR2(10) category_id FK
+        VARCHAR2(7) budget_month
+        NUMBER(8) month_start_date_key FK
+        NUMBER(10_2) budget_limit_inr
+        NUMBER(3) alert_threshold_pct
+    }
+
+    FACT_TRANSACTIONS {
+        VARCHAR2(12) transaction_id PK
+        VARCHAR2(10) user_id FK
+        VARCHAR2(10) account_id FK
+        VARCHAR2(10) category_id FK
+        VARCHAR2(40) raw_category_name
+        VARCHAR2(10) merchant_id FK
+        NUMBER(8) transaction_date_key FK
+        NUMBER(8) posted_date_key FK
+        DATE transaction_date
+        DATE posted_date
+        VARCHAR2(10) transaction_type
+        NUMBER(10_2) amount_inr
+        NUMBER(10_2) signed_amount_inr
+        VARCHAR2(20) payment_mode
+        VARCHAR2(15) transaction_status
+        CHAR(1) is_recurring
+        CHAR(1) is_weekend_txn
+        VARCHAR2(120) notes
+        VARCHAR2(30) categorisation_source
+        CHAR(1) was_uncategorised
+    }
+
+    DIM_USERS ||--o{ DIM_ACCOUNTS : "owns"
+    DIM_USERS ||--o{ FACT_TRANSACTIONS : "initiates"
+    DIM_USERS ||--o{ FACT_MONTHLY_BUDGETS : "configures"
+    DIM_CATEGORIES ||--o{ DIM_MERCHANTS : "defaults_to"
+    DIM_CATEGORIES ||--o{ FACT_TRANSACTIONS : "classifies"
+    DIM_CATEGORIES ||--o{ FACT_MONTHLY_BUDGETS : "caps"
+    DIM_ACCOUNTS ||--o{ FACT_TRANSACTIONS : "funds"
+    DIM_MERCHANTS ||--o{ FACT_TRANSACTIONS : "receives"
+    DIM_DATE ||--o{ FACT_TRANSACTIONS : "transaction_date_key"
+    DIM_DATE ||--o{ FACT_TRANSACTIONS : "posted_date_key (role-playing)"
+    DIM_DATE ||--o{ FACT_MONTHLY_BUDGETS : "month_start_date_key"

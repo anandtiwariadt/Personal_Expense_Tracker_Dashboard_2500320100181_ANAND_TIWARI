@@ -1,0 +1,67 @@
+Table Name,Column Name,Data Type,Description,Example Value,Validation Rule
+dim_users,user_id,VARCHAR2(10),Unique synthetic user identifier (Primary Key),USR001,NOT NULL; UNIQUE; matches ^USR\d{3}$
+dim_users,user_segment,VARCHAR2(30),Customer lifecycle/occupation segment,Early Career,NOT NULL; IN ('Student','Early Career','Mid-Career Professional','Freelancer')
+dim_users,age_group,VARCHAR2(10),Age bracket for aggregate demographic analysis,25-34,NOT NULL; IN ('18-24','25-34','35-44','45-54')
+dim_users,city,VARCHAR2(30),User primary city of residence,Bengaluru,NOT NULL; trimmed title case
+dim_users,city_tier,VARCHAR2(10),Indian city cost-of-living tier,Tier 1,NOT NULL; IN ('Tier 1','Tier 2','Tier 3')
+dim_users,monthly_income_inr,NUMBER(10,2),Declared synthetic monthly income in INR,65000.00,NOT NULL; > 0
+dim_users,income_bracket,VARCHAR2(15),Banded monthly income tier,35K - 75K,NOT NULL; IN ('< 35K','35K - 75K','75K - 130K','130K+')
+dim_users,savings_goal_pct,NUMBER(3),Target monthly savings percentage,20,NOT NULL; BETWEEN 5 AND 60
+dim_users,onboarding_date,DATE,User account onboarding date (YYYY-MM-DD),2023-06-15,NOT NULL; valid ISO date
+dim_categories,category_id,VARCHAR2(10),Unique expense sub-category identifier (Primary Key),CAT005,NOT NULL; UNIQUE; matches ^CAT\d{3}$
+dim_categories,category_name,VARCHAR2(40),Parent spending category name,Dining & Food Delivery,NOT NULL; canonical trimmed label
+dim_categories,sub_category,VARCHAR2(40),Granular spending sub-category,Food Delivery Apps,NOT NULL; canonical trimmed label
+dim_categories,expense_type,VARCHAR2(15),Essentiality classification,Discretionary,NOT NULL; IN ('Essential','Discretionary','Unclassified')
+dim_categories,is_fixed_cost,CHAR(1),Indicates recurring fixed monthly obligation,N,NOT NULL; IN ('Y','N')
+dim_accounts,account_id,VARCHAR2(10),Unique payment account identifier (Primary Key),ACC0001,NOT NULL; UNIQUE; matches ^ACC\d{4}$
+dim_accounts,user_id,VARCHAR2(10),Owner user identifier (Foreign Key -> dim_users),USR001,NOT NULL; exists in dim_users.user_id
+dim_accounts,account_type,VARCHAR2(20),Payment instrument type,UPI Wallet,NOT NULL; IN ('UPI Wallet','Debit Card','Credit Card','Savings Bank','Cash')
+dim_accounts,bank_or_provider,VARCHAR2(30),Issuing bank or wallet provider,PhonePe / HDFC,NOT NULL
+dim_accounts,payment_channel,VARCHAR2(20),Grouped payment channel,Digital UPI,NOT NULL; IN ('Digital UPI','Card','NetBanking','Cash')
+dim_accounts,is_active,CHAR(1),Whether the account is active,Y,NOT NULL; IN ('Y','N')
+dim_merchants,merchant_id,VARCHAR2(10),Unique merchant identifier (Primary Key),MCH013,NOT NULL; UNIQUE; matches ^MCH\d{3}$
+dim_merchants,merchant_name,VARCHAR2(40),Merchant display name,Swiggy,NOT NULL
+dim_merchants,default_category_id,VARCHAR2(10),Default mapped category (Foreign Key -> dim_categories),CAT005,NOT NULL; exists in dim_categories.category_id
+dim_merchants,merchant_type,VARCHAR2(25),Merchant business format,Online,NOT NULL; IN ('Online','Offline Retail','Subscription','Utility Provider','P2P / Unverified')
+dim_merchants,city_tier_availability,VARCHAR2(20),Geographic reach across city tiers,All Tiers,NOT NULL; IN ('All Tiers','Tier 1-2')
+dim_date,date_key,NUMBER(8),Surrogate integer date key YYYYMMDD (Primary Key),20240229,NOT NULL; UNIQUE; valid YYYYMMDD
+dim_date,full_date,DATE,Calendar date YYYY-MM-DD,2024-02-29,NOT NULL; 2024-01-01 to 2025-12-31
+dim_date,year,NUMBER(4),Calendar year,2024,NOT NULL; IN (2024, 2025)
+dim_date,quarter,NUMBER(1),Calendar quarter number,1,NOT NULL; BETWEEN 1 AND 4
+dim_date,quarter_label,VARCHAR2(10),Quarter-Year label,Q1-2024,NOT NULL
+dim_date,month_num,NUMBER(2),Calendar month number,2,NOT NULL; BETWEEN 1 AND 12
+dim_date,month_name,VARCHAR2(5),Abbreviated month name,Feb,NOT NULL
+dim_date,year_month,VARCHAR2(7),Year-Month key YYYY-MM,2024-02,NOT NULL; matches ^\d{4}-\d{2}$
+dim_date,day_of_month,NUMBER(2),Day number within month,29,NOT NULL; BETWEEN 1 AND 31
+dim_date,day_of_week,NUMBER(1),ISO day of week (1=Mon to 7=Sun),4,NOT NULL; BETWEEN 1 AND 7
+dim_date,day_name,VARCHAR2(12),Full weekday name,Thursday,NOT NULL
+dim_date,is_weekend,CHAR(1),Weekend indicator (Saturday/Sunday),N,NOT NULL; IN ('Y','N')
+dim_date,is_month_end,CHAR(1),Month-end boundary date flag,Y,NOT NULL; IN ('Y','N')
+dim_date,season,VARCHAR2(15),Indian spending season,Winter,NOT NULL; IN ('Winter','Summer','Monsoon','Festive')
+fact_budgets,budget_id,VARCHAR2(12),Unique monthly budget record ID (Primary Key),BDG000001,NOT NULL; UNIQUE
+fact_budgets,user_id,VARCHAR2(10),User identifier (Foreign Key -> dim_users),USR001,NOT NULL; exists in dim_users.user_id
+fact_budgets,category_id,VARCHAR2(10),Category identifier (Foreign Key -> dim_categories),CAT005,NOT NULL; exists in dim_categories.category_id
+fact_budgets,budget_month,VARCHAR2(7),Target budget month YYYY-MM,2024-01,NOT NULL; matches ^\d{4}-\d{2}$
+fact_budgets,month_start_date_key,NUMBER(8),Month start date FK -> dim_date.date_key,20240101,NOT NULL; exists in dim_date.date_key
+fact_budgets,budget_limit_inr,NUMBER(10,2),Allocated monthly spend cap in INR,1800.00,NOT NULL; > 0 (zero/negative excluded)
+fact_budgets,alert_threshold_pct,NUMBER(3),Warning threshold % of budget limit,85,NOT NULL; BETWEEN 50 AND 100
+fact_transactions,transaction_id,VARCHAR2(12),Unique transaction ID (Primary Key),TXN000001,NOT NULL; UNIQUE after deduplication
+fact_transactions,user_id,VARCHAR2(10),User identifier (Foreign Key -> dim_users),USR001,NOT NULL; exists in dim_users.user_id
+fact_transactions,account_id,VARCHAR2(10),Account identifier (Foreign Key -> dim_accounts),ACC0001,NOT NULL; exists in dim_accounts.account_id
+fact_transactions,category_id,VARCHAR2(10),Cleaned/categorised category ID (Foreign Key -> dim_categories),CAT005,NOT NULL; exists in dim_categories.category_id
+fact_transactions,raw_category_name,VARCHAR2(40),Standardized raw category label before/after mapping,Dining & Food Delivery,NOT NULL; whitespace trimmed
+fact_transactions,merchant_id,VARCHAR2(10),Merchant identifier (Foreign Key -> dim_merchants),MCH013,NOT NULL; exists in dim_merchants.merchant_id (orphans -> MCH000)
+fact_transactions,transaction_date_key,NUMBER(8),Transaction date FK -> dim_date.date_key,20240229,NOT NULL; exists in dim_date.date_key
+fact_transactions,posted_date_key,NUMBER(8),Settlement date FK -> dim_date.date_key (role-playing),20240301,NULLABLE for Pending/Cancelled; >= transaction_date_key when present
+fact_transactions,transaction_date,DATE,ISO date transaction occurred,2024-02-29,NOT NULL; valid ISO YYYY-MM-DD
+fact_transactions,posted_date,DATE,ISO date transaction posted/settled,2024-03-01,NULLABLE for Pending/Cancelled; >= transaction_date when present
+fact_transactions,transaction_type,VARCHAR2(10),Transaction direction,Expense,NOT NULL; IN ('Expense','Refund')
+fact_transactions,amount_inr,NUMBER(10,2),Gross unsigned transaction amount in INR,425.50,NOT NULL; > 0 and < 1000000
+fact_transactions,signed_amount_inr,NUMBER(10,2),Signed net spend (+Expense / -Refund / NULL if unsettled),425.50,NULLABLE for Pending/Cancelled; +amount for Completed Expense; -amount for Refunded
+fact_transactions,payment_mode,VARCHAR2(20),Standardized payment mode,UPI Wallet,NOT NULL (imputed from dim_accounts if missing)
+fact_transactions,transaction_status,VARCHAR2(15),Settlement status,Completed,NOT NULL; IN ('Completed','Refunded','Pending','Cancelled')
+fact_transactions,is_recurring,CHAR(1),Recurring fixed expense indicator,N,NOT NULL; IN ('Y','N')
+fact_transactions,is_weekend_txn,CHAR(1),Occurred on Saturday/Sunday indicator,N,NOT NULL; IN ('Y','N')
+fact_transactions,notes,VARCHAR2(120),Free-text transaction description,Food Delivery Apps at Swiggy,NULLABLE; trimmed text
+fact_transactions,categorisation_source,VARCHAR2(30),Audit column added by cleaning script,Merchant Lookup,NOT NULL; IN ('Original','Merchant Lookup','Keyword Rule','Remained Uncategorised')
+fact_transactions,was_uncategorised,CHAR(1),Audit flag indicating raw CAT999 entry,N,NOT NULL; IN ('Y','N')

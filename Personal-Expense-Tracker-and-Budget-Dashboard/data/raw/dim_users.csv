@@ -1,0 +1,121 @@
+user_id,user_segment,age_group,city,city_tier,monthly_income_inr,income_bracket,savings_goal_pct,onboarding_date
+USR001,Mid-Career Professional,35-44,Kochi,Tier 2,192700.0,130K+,15,2023-09-12
+USR002,Student,18-24,Jaipur,Tier 2,22700.0,< 35K,35,2023-09-19
+USR003,Student,18-24,Indore,Tier 3,15600.0,< 35K,25,2023-05-16
+USR004,Freelancer,35-44,Indore,Tier 3,108200.0,75K - 130K,25,2023-06-11
+USR005,Early Career,25-34,Bengaluru,Tier 1,44500.0,35K - 75K,35,2023-10-30
+USR006,Mid-Career Professional,45-54,Bengaluru,Tier 1,150900.0,130K+,15,2023-12-21
+USR007,Freelancer,35-44,Kochi,Tier 2,64500.0,35K - 75K,20,2023-06-20
+USR008,Student,18-24,Ahmedabad,Tier 2,21600.0,< 35K,15,2023-12-03
+USR009,Freelancer,35-44,Indore,Tier 3,65900.0,35K - 75K,20,2023-01-28
+USR010,Student,18-24,Jaipur,Tier 2,13800.0,< 35K,30,2023-06-23
+USR011,Early Career,25-34,Ahmedabad,Tier 2,54400.0,35K - 75K,15,2023-10-31
+USR012,Mid-Career Professional,25-34,Bengaluru,Tier 1,218000.0,130K+,25,2023-10-21
+USR013,Early Career,18-24,Lucknow,Tier 3,55000.0,35K - 75K,30,2023-02-21
+USR014,Student,18-24,Indore,Tier 3,19600.0,< 35K,15,2023-10-12
+USR015,Mid-Career Professional,35-44,Kochi,Tier 2,183200.0,130K+,25,2023-07-04
+USR016,Student,18-24,Ahmedabad,Tier 2,13600.0,< 35K,25,2023-09-01
+USR017,Early Career,25-34,Lucknow,Tier 3,57900.0,35K - 75K,25,2023-08-20
+USR018,Mid-Career Professional,35-44,Mumbai,Tier 1,143800.0,130K+,30,2023-01-12
+USR019,Early Career,18-24,Coimbatore,Tier 3,45200.0,35K - 75K,35,2023-11-08
+USR020,Early Career,18-24,Lucknow,Tier 3,40600.0,35K - 75K,35,2023-04-18
+USR021,Mid-Career Professional,35-44,Bengaluru,Tier 1,211200.0,130K+,35,2023-08-31
+USR022,Early Career,25-34,Pune,Tier 2,43000.0,35K - 75K,20,2023-01-09
+USR023,Student,18-24,Indore,Tier 3,15700.0,< 35K,30,2023-09-19
+USR024,Early Career,18-24,Bengaluru,Tier 1,48800.0,35K - 75K,30,2023-06-30
+USR025,Early Career,25-34,Pune,Tier 2,48700.0,35K - 75K,30,2023-08-10
+USR026,Student,18-24,Hyderabad,Tier 1,15700.0,< 35K,20,2023-12-18
+USR027,Freelancer,35-44,Jaipur,,71600.0,35K - 75K,30,2023-12-20
+USR028,Mid-Career Professional,45-54,Delhi NCR,Tier 1,164200.0,130K+,30,2023-04-10
+USR029,Student,18-24,Pune,Tier 2,18400.0,< 35K,35,2023-09-14
+USR030,Early Career,25-34,Delhi NCR,Tier 1,69400.0,35K - 75K,15,2023-06-19
+USR031,Mid-Career Professional,35-44,Lucknow,Tier 3,149400.0,130K+,25,2023-04-23
+USR032,Mid-Career Professional,35-44,Ahmedabad,Tier 2,167300.0,130K+,15,2023-10-04
+USR033,Student,18-24,Pune,Tier 2,18900.0,< 35K,15,2023-05-01
+USR034,Student,18-24,Kochi,Tier 2,20200.0,< 35K,15,2023-10-17
+USR035,Freelancer,25-34,Bengaluru,Tier 1,118600.0,75K - 130K,20,2023-08-12
+USR036,Student,18-24,Ahmedabad,Tier 2,25400.0,< 35K,25,2023-06-26
+USR037,Mid-Career Professional,25-34,Mumbai,Tier 1,169500.0,130K+,30,2023-06-29
+USR038,Freelancer,35-44,Bengaluru,,106200.0,75K - 130K,35,2023-04-08
+USR039,Early Career,25-34,Jaipur,Tier 2,54400.0,35K - 75K,20,2023-01-08
+USR040,Mid-Career Professional,45-54,Mumbai,Tier 1,120900.0,75K - 130K,20,2023-07-22
+USR041,Student,18-24,Kochi,Tier 2,15900.0,< 35K,30,2023-03-31
+USR042,Mid-Career Professional,25-34,Kochi,Tier 2,181800.0,130K+,15,2023-08-13
+USR043,Early Career,18-24,Coimbatore,Tier 3,31900.0,< 35K,25,2023-07-19
+USR044,Mid-Career Professional,45-54,Pune,,186600.0,130K+,20,2023-03-15
+USR045,Early Career,25-34,Coimbatore,,49000.0,35K - 75K,20,2023-12-28
+USR046,Student,18-24,Coimbatore,Tier 3,10700.0,< 35K,20,2023-06-08
+USR047,Freelancer,35-44,Bengaluru,Tier 1,137800.0,130K+,35,2023-11-22
+USR048,Freelancer,35-44,Bengaluru,Tier 1,88100.0,75K - 130K,15,2023-10-09
+USR049,Mid-Career Professional,35-44,Pune,Tier 2,99500.0,75K - 130K,30,2023-09-30
+USR050,Early Career,25-34,Mumbai,Tier 1,53000.0,35K - 75K,15,2023-02-14
+USR051,Mid-Career Professional,25-34,Lucknow,Tier 3,93400.0,75K - 130K,20,2023-08-07
+USR052,Freelancer,25-34,Mumbai,Tier 1,87400.0,75K - 130K,35,2023-10-11
+USR053,Freelancer,35-44,Jaipur,Tier 2,59400.0,35K - 75K,35,2023-01-06
+USR054,Early Career,18-24,Hyderabad,Tier 1,74100.0,35K - 75K,35,2023-02-14
+USR055,Early Career,25-34,Coimbatore,Tier 3,51300.0,35K - 75K,25,2023-03-14
+USR056,Mid-Career Professional,45-54,Mumbai,Tier 1,204900.0,130K+,35,2023-02-17
+USR057,Student,18-24,Ahmedabad,Tier 2,17600.0,< 35K,35,2023-12-22
+USR058,Early Career,18-24,Hyderabad,Tier 1,73400.0,35K - 75K,35,2023-07-10
+USR059,Freelancer,35-44,Hyderabad,Tier 1,54600.0,35K - 75K,25,2023-02-24
+USR060,Student,18-24,Ahmedabad,Tier 2,14000.0,< 35K,30,2023-06-02
+USR061,Freelancer,35-44,Bengaluru,Tier 1,159000.0,130K+,30,2023-10-21
+USR062,Early Career,25-34,Ahmedabad,Tier 2,36700.0,35K - 75K,30,2023-02-09
+USR063,Mid-Career Professional,45-54,Delhi NCR,Tier 1,133800.0,130K+,20,2023-07-13
+USR064,Mid-Career Professional,45-54,Coimbatore,Tier 3,137300.0,130K+,20,2023-05-31
+USR065,Early Career,18-24,Coimbatore,,53900.0,35K - 75K,35,2023-11-13
+USR066,Early Career,18-24,Jaipur,Tier 2,45900.0,35K - 75K,35,2023-09-30
+USR067,Mid-Career Professional,25-34,Coimbatore,Tier 3,81700.0,75K - 130K,25,2023-08-05
+USR068,Student,18-24,Delhi NCR,Tier 1,18800.0,< 35K,35,2023-12-04
+USR069,Freelancer,25-34,Bengaluru,Tier 1,70800.0,35K - 75K,20,2023-07-30
+USR070,Student,18-24,Bengaluru,Tier 1,14100.0,< 35K,30,2023-01-21
+USR071,Student,18-24,Lucknow,Tier 3,17200.0,< 35K,15,2023-07-08
+USR072,Early Career,25-34,Kochi,Tier 2,49400.0,35K - 75K,25,2023-09-26
+USR073,Freelancer,25-34,Lucknow,Tier 3,41900.0,35K - 75K,15,2023-11-21
+USR074,Early Career,25-34,Delhi NCR,,69000.0,35K - 75K,25,2023-04-14
+USR075,Early Career,25-34,Mumbai,Tier 1,66700.0,35K - 75K,15,2023-02-04
+USR076,Student,18-24,Lucknow,Tier 3,21200.0,< 35K,30,2023-02-06
+USR077,Mid-Career Professional,45-54,Indore,Tier 3,176400.0,130K+,20,2023-10-20
+USR078,Mid-Career Professional,35-44,Ahmedabad,Tier 2,183000.0,130K+,30,2023-02-19
+USR079,Early Career,25-34,Hyderabad,Tier 1,82800.0,75K - 130K,35,2023-06-18
+USR080,Early Career,25-34,Kochi,Tier 2,47200.0,35K - 75K,15,2023-02-21
+USR081,Early Career,18-24,Bengaluru,Tier 1,52600.0,35K - 75K,20,2023-05-15
+USR082,Early Career,18-24,Indore,Tier 3,44100.0,35K - 75K,15,2023-09-08
+USR083,Early Career,25-34,Indore,Tier 3,63300.0,35K - 75K,35,2023-06-25
+USR084,Early Career,25-34,Jaipur,,71600.0,35K - 75K,25,2023-08-27
+USR085,Mid-Career Professional,35-44,Ahmedabad,Tier 2,165200.0,130K+,15,2023-04-16
+USR086,Mid-Career Professional,25-34,Mumbai,Tier 1,198700.0,130K+,25,2023-11-11
+USR087,Student,18-24,Coimbatore,Tier 3,11300.0,< 35K,30,2023-08-15
+USR088,Student,18-24,Kochi,Tier 2,25100.0,< 35K,30,2023-02-20
+USR089,Freelancer,35-44,Bengaluru,,120000.0,75K - 130K,25,2023-10-13
+USR090,Mid-Career Professional,45-54,Coimbatore,,101100.0,75K - 130K,30,2023-08-04
+USR091,Student,18-24,Jaipur,Tier 2,14400.0,< 35K,30,2023-02-17
+USR092,Mid-Career Professional,45-54,Ahmedabad,,144900.0,130K+,25,2023-09-23
+USR093,Mid-Career Professional,25-34,Indore,Tier 3,125800.0,75K - 130K,25,2023-02-20
+USR094,Student,18-24,Coimbatore,Tier 3,11600.0,< 35K,30,2023-02-02
+USR095,Mid-Career Professional,35-44,Indore,Tier 3,155100.0,130K+,20,2023-09-02
+USR096,Early Career,25-34,Indore,Tier 3,57800.0,35K - 75K,30,2023-04-09
+USR097,Early Career,18-24,Jaipur,Tier 2,42600.0,35K - 75K,35,2023-02-23
+USR098,Freelancer,25-34,Ahmedabad,Tier 2,83300.0,75K - 130K,15,2023-09-24
+USR099,Mid-Career Professional,45-54,Coimbatore,Tier 3,155700.0,130K+,30,2023-06-24
+USR100,Early Career,25-34,Kochi,Tier 2,66100.0,35K - 75K,35,2023-12-14
+USR101,Student,18-24,Delhi NCR,Tier 1,24100.0,< 35K,35,2023-02-14
+USR102,Mid-Career Professional,35-44,Bengaluru,Tier 1,197500.0,130K+,15,2023-02-04
+USR103,Mid-Career Professional,45-54,Pune,Tier 2,124000.0,75K - 130K,25,2023-04-26
+USR104,Early Career,25-34,Pune,Tier 2,74600.0,35K - 75K,30,2023-07-18
+USR105,Freelancer,35-44,Bengaluru,Tier 1,152900.0,130K+,20,2023-10-11
+USR106,Student,18-24,Lucknow,Tier 3,22100.0,< 35K,15,2023-08-31
+USR107,Mid-Career Professional,25-34,Ahmedabad,Tier 2,197400.0,130K+,35,2023-01-11
+USR108,Early Career,18-24,Pune,Tier 2,68600.0,35K - 75K,35,2023-03-14
+USR109,Freelancer,35-44,Hyderabad,Tier 1,55900.0,35K - 75K,15,2023-01-02
+USR110,Student,18-24,Lucknow,Tier 3,19700.0,< 35K,30,2023-12-18
+USR111,Mid-Career Professional,45-54,Delhi NCR,Tier 1,109200.0,75K - 130K,35,2023-12-20
+USR112,Mid-Career Professional,45-54,Coimbatore,Tier 3,147200.0,130K+,35,2023-06-12
+USR113,Early Career,25-34,Mumbai,,47400.0,35K - 75K,25,2023-07-17
+USR114,Mid-Career Professional,35-44,Indore,Tier 3,163100.0,130K+,15,2023-10-24
+USR115,Student,18-24,Indore,Tier 3,13400.0,< 35K,15,2023-09-17
+USR116,Freelancer,35-44,Indore,,42900.0,35K - 75K,15,2023-08-13
+USR117,Student,18-24,Delhi NCR,Tier 1,25200.0,< 35K,35,2023-05-31
+USR118,Student,18-24,Bengaluru,Tier 1,16800.0,< 35K,20,2023-12-24
+USR119,Early Career,25-34,Jaipur,Tier 2,62700.0,35K - 75K,35,2023-07-28
+USR120,Student,18-24,Delhi NCR,Tier 1,18700.0,< 35K,35,2023-06-02

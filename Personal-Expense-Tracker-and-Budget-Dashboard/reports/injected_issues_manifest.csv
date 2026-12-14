@@ -1,0 +1,13 @@
+issue_code,table_name,rows_injected,expected_handling
+uncategorised_expenses,fact_transactions,480,Re-categorise via merchant lookup & keyword rules; preserve audit flag
+inconsistent_text_labels,fact_transactions,240,"Strip whitespace, standardize case, map synonyms to canonical labels"
+missing_non_key_fields,"fact_transactions,dim_users",732,"Impute payment_mode from dim_accounts, city_tier from city, retain missing notes as None"
+invalid_transaction_status,fact_transactions,75,"Flag invalid status, nullify signed_amount_inr, exclude from settled spend totals"
+mixed_date_formats,fact_transactions,220,Parse multi-format dates to canonical YYYY-MM-DD and recompute date_key
+posted_before_transaction_date,fact_transactions,65,Detect negative settlement lag and align posted_date to transaction_date
+impossible_numeric_values,"fact_transactions,fact_budgets",95,"Exclude/quarantine impossible zero/negative expenses, extreme glitches (9999999), and invalid budgets <= 0"
+orphan_foreign_keys,fact_transactions,45,Map orphan merchant_id to MCH000 (Unknown Merchant); quarantine orphan user_id rows to preserve RI
+inconsistent_flag_encodings,"fact_transactions,dim_accounts",350,Standardize all boolean flags to canonical 'Y' / 'N'
+duplicate_transaction_id,fact_transactions,140,Deduplicate by transaction_id keeping first valid canonical row
+legitimate_pending_cancelled_empty_posted,fact_transactions,1707,Control case: retain rows with NULL posted_date and NULL signed_amount_inr (do not coerce to 0)
+legitimate_refund_entries,fact_transactions,1542,Control case: retain refunds with negative signed_amount_inr to offset spend

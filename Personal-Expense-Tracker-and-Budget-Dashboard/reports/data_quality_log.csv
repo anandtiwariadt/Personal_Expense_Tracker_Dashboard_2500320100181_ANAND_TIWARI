@@ -1,0 +1,18 @@
+table_name,issue,rule_applied,rows_affected,action_type
+dim_users,missing_city_tier,Imputed missing city_tier using canonical city-to-tier mapping,12,Corrected
+dim_accounts,inconsistent_flag_encodings,Standardized is_active flags to canonical Y/N,30,Corrected
+fact_budgets,impossible_numeric_values,Excluded budget rows with budget_limit_inr <= 0 to prevent zero-division in utilization KPIs,15,Excluded
+fact_transactions,duplicate_transaction_id,Kept first canonical record per transaction_id; quarantined duplicate rows,140,Excluded
+fact_transactions,orphan_user_or_account_fk,Quarantined transactions referencing missing user_id or account_id to enforce FK integrity,20,Excluded
+fact_transactions,orphan_merchant_fk,Mapped unknown merchant_id values to MCH000 (Unknown / Unverified Merchant) and retained rows,25,Corrected
+fact_transactions,invalid_transaction_status,"Quarantined rows with non-canonical status (UNKNOWN_ERR, Error, Voided)",75,Excluded
+fact_transactions,impossible_numeric_values,"Quarantined transactions with amount_inr <= 0 or extreme glitch outliers >= 1,000,000 INR",80,Excluded
+fact_transactions,mixed_date_formats,"Parsed DD/MM/YYYY, DD-Mon-YYYY, and YYYY/MM/DD to canonical YYYY-MM-DD and rebuilt date_key",220,Corrected
+fact_transactions,posted_before_transaction_date,Detected negative settlement lags (posted_date < transaction_date) and aligned posted_date to transaction_date,65,Corrected
+fact_transactions,missing_payment_mode,Imputed missing payment_mode from dim_accounts.account_type via account_id,318,Corrected
+fact_transactions,inconsistent_flag_encodings,Standardized is_recurring and is_weekend_txn flags (1/0/True/False/yes/no) to Y/N,638,Corrected
+fact_transactions,inconsistent_text_labels,"Trimmed whitespace, standardized case, and aligned raw_category_name & payment_mode to canonical taxonomy",479,Corrected
+fact_transactions,uncategorised_expenses_resolved,"Categorised raw CAT999 entries (480 via merchant lookup, 0 via keyword rules, 0 remained CAT999)",480,Corrected
+fact_transactions,missing_notes_retained,Retained legitimate missing free-text notes as NULL without dropping transactions,397,Retained
+fact_transactions,legitimate_pending_cancelled_retained,Retained Pending/Cancelled rows with NULL posted_date & NULL signed_amount_inr (never coerced to 0),1707,Retained
+fact_transactions,legitimate_refund_entries_retained,Retained Refunded entries with negative signed_amount_inr to offset gross category spend,1542,Retained

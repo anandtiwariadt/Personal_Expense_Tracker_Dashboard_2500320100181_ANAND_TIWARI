@@ -1,0 +1,23 @@
+category_id,category_name,sub_category,expense_type,is_fixed_cost
+CAT001,Housing & Rent,Monthly Rent,Essential,Y
+CAT002,Housing & Rent,Home Maintenance,Essential,N
+CAT003,Groceries,Supermarket & Kirana,Essential,N
+CAT004,Groceries,Fresh Produce & Dairy,Essential,N
+CAT005,Dining & Food Delivery,Food Delivery Apps,Discretionary,N
+CAT006,Dining & Food Delivery,Restaurants & Cafes,Discretionary,N
+CAT007,Transport & Fuel,Cab & Metro Transit,Essential,N
+CAT008,Transport & Fuel,Fuel & Vehicle Care,Essential,N
+CAT009,Utilities & Bills,Electricity & Water,Essential,Y
+CAT010,Utilities & Bills,Internet & Mobile,Essential,Y
+CAT011,Shopping & Lifestyle,Apparel & Footwear,Discretionary,N
+CAT012,Shopping & Lifestyle,Electronics & Gadgets,Discretionary,N
+CAT013,Shopping & Lifestyle,Personal Care,Discretionary,N
+CAT014,Healthcare,Pharmacy & Medicines,Essential,N
+CAT015,Healthcare,Doctor & Diagnostics,Essential,N
+CAT016,Entertainment & Subscriptions,OTT & Music Streaming,Discretionary,Y
+CAT017,Entertainment & Subscriptions,Movies & Events,Discretionary,N
+CAT018,Education & Upskilling,Online Courses & Books,Essential,N
+CAT019,Education & Upskilling,Tuition & Exam Fees,Essential,Y
+CAT020,Travel,Flights & Rail,Discretionary,N
+CAT021,Travel,Hotels & Stays,Discretionary,N
+CAT999,Uncategorised,Pending Classification,Unclassified,N

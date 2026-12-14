@@ -1,0 +1,27 @@
+{
+  "fact_transactions": {
+    "original_row_count": 36140,
+    "cleaned_row_count": 35825,
+    "excluded_row_count": 315,
+    "duplicate_count": 140,
+    "orphan_fk_excluded": 20,
+    "invalid_status_excluded": 75,
+    "impossible_numeric_excluded": 80,
+    "orphan_merchant_mapped": 25,
+    "mixed_dates_parsed": 220,
+    "negative_lag_corrected": 65,
+    "missing_payment_mode_imputed": 318,
+    "missing_notes_retained": 397,
+    "uncategorised_total": 480,
+    "uncategorised_resolved_merchant": 480,
+    "uncategorised_resolved_keyword": 0,
+    "uncategorised_remaining": 0,
+    "pending_cancelled_retained": 1707,
+    "refunds_retained": 1542
+  },
+  "fact_budgets": {
+    "original_row_count": 34560,
+    "cleaned_row_count": 34545,
+    "excluded_invalid_budgets": 15
+  }
+}

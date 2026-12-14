@@ -1,0 +1,198 @@
+// =============================================================================
+// Power BI DAX Measures — Personal Expense Tracker and Budget Dashboard
+// Model Tables:
+//   fact_transactions, fact_budgets, dim_date, dim_users,
+//   dim_categories, dim_accounts, dim_merchants
+// Zero-Division Policy: Always use DIVIDE(num, den, BLANK())
+// =============================================================================
+
+// -----------------------------------------------------------------------------
+// 1. CORE TRANSACTION & VOLUME MEASURES
+// -----------------------------------------------------------------------------
+Total Settled Transactions =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[transaction_status] IN {"Completed", "Refunded"}
+)
+
+Total Completed Expenses Count =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[transaction_status] = "Completed",
+    fact_transactions[transaction_type] = "Expense"
+)
+
+Total Gross Expense (INR) =
+CALCULATE(
+    SUM(fact_transactions[amount_inr]),
+    fact_transactions[transaction_status] = "Completed",
+    fact_transactions[transaction_type] = "Expense"
+)
+
+Total Refunds (INR) =
+CALCULATE(
+    SUM(fact_transactions[amount_inr]),
+    fact_transactions[transaction_status] = "Refunded",
+    fact_transactions[transaction_type] = "Refund"
+)
+
+Net Spend (INR) =
+CALCULATE(
+    SUM(fact_transactions[signed_amount_inr]),
+    fact_transactions[transaction_status] IN {"Completed", "Refunded"}
+)
+
+Average Expense (INR) =
+CALCULATE(
+    AVERAGE(fact_transactions[amount_inr]),
+    fact_transactions[transaction_status] = "Completed",
+    fact_transactions[transaction_type] = "Expense"
+)
+
+Median Expense (INR) =
+CALCULATE(
+    MEDIAN(fact_transactions[amount_inr]),
+    fact_transactions[transaction_status] = "Completed",
+    fact_transactions[transaction_type] = "Expense"
+)
+
+// -----------------------------------------------------------------------------
+// 2. TIME INTELLIGENCE (Previous Period & MoM Growth %)
+// -----------------------------------------------------------------------------
+Previous Month Net Spend =
+CALCULATE(
+    [Net Spend (INR)],
+    DATEADD(dim_date[full_date], -1, MONTH)
+)
+
+MoM Spend Growth % =
+VAR CurrSpend = [Net Spend (INR)]
+VAR PrevSpend = [Previous Month Net Spend]
+RETURN
+    IF(
+        NOT ISBLANK(PrevSpend) && PrevSpend > 0,
+        DIVIDE(CurrSpend - PrevSpend, PrevSpend, BLANK()),
+        BLANK()
+    )
+
+// -----------------------------------------------------------------------------
+// 3. BUDGET UTILIZATION & BREACH RATE MEASURES
+// -----------------------------------------------------------------------------
+Total Budget Limit (INR) =
+SUM(fact_budgets[budget_limit_inr])
+
+Budget Variance (INR) =
+[Net Spend (INR)] - [Total Budget Limit (INR)]
+
+Budget Utilization % =
+DIVIDE(
+    [Net Spend (INR)],
+    [Total Budget Limit (INR)],
+    BLANK()
+)
+
+// Evaluate breach at the (user_id, category_id, year_month) grain
+Active Budget Pairs =
+COUNTROWS(
+    FILTER(
+        SUMMARIZE(
+            fact_budgets,
+            fact_budgets[user_id],
+            fact_budgets[category_id],
+            fact_budgets[budget_month]
+        ),
+        VAR _uid = fact_budgets[user_id]
+        VAR _cid = fact_budgets[category_id]
+        VAR _ym  = fact_budgets[budget_month]
+        VAR _txns =
+            CALCULATE(
+                [Total Settled Transactions],
+                ALL(dim_date),
+                dim_date[year_month] = _ym,
+                fact_transactions[user_id] = _uid,
+                fact_transactions[category_id] = _cid
+            )
+        RETURN _txns > 0
+    )
+)
+
+Budget Breach Count =
+COUNTROWS(
+    FILTER(
+        SUMMARIZE(
+            fact_budgets,
+            fact_budgets[user_id],
+            fact_budgets[category_id],
+            fact_budgets[budget_month],
+            "Cap", SUM(fact_budgets[budget_limit_inr])
+        ),
+        VAR _uid = fact_budgets[user_id]
+        VAR _cid = fact_budgets[category_id]
+        VAR _ym  = fact_budgets[budget_month]
+        VAR _spend =
+            CALCULATE(
+                [Net Spend (INR)],
+                ALL(dim_date),
+                dim_date[year_month] = _ym,
+                fact_transactions[user_id] = _uid,
+                fact_transactions[category_id] = _cid
+            )
+        VAR _txns =
+            CALCULATE(
+                [Total Settled Transactions],
+                ALL(dim_date),
+                dim_date[year_month] = _ym,
+                fact_transactions[user_id] = _uid,
+                fact_transactions[category_id] = _cid
+            )
+        RETURN _txns > 0 && _spend > [Cap]
+    )
+)
+
+Budget Breach Rate % =
+DIVIDE(
+    [Budget Breach Count],
+    [Active Budget Pairs],
+    BLANK()
+)
+
+// -----------------------------------------------------------------------------
+// 4. CATEGORY, REFUND & AUDIT KPIs
+// -----------------------------------------------------------------------------
+Discretionary Net Spend (INR) =
+CALCULATE(
+    [Net Spend (INR)],
+    dim_categories[expense_type] = "Discretionary"
+)
+
+Discretionary Spend Share % =
+DIVIDE(
+    [Discretionary Net Spend (INR)],
+    [Net Spend (INR)],
+    BLANK()
+)
+
+Refund Count =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[transaction_status] = "Refunded"
+)
+
+Refund Rate % =
+DIVIDE(
+    [Refund Count],
+    [Total Settled Transactions],
+    BLANK()
+)
+
+Originally Uncategorised Audited =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[was_uncategorised] = "Y"
+)
+
+Month-End Boundary Txns =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    dim_date[is_month_end] = "Y"
+)
